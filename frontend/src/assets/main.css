@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: linear-gradient(135deg, #fdf6ee 0%, #fef9f3 50%, #fdf2e8 100%);
+  min-height: 100vh;
+}

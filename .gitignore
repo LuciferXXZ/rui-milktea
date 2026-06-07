@@ -1,0 +1,53 @@
+# ===== Java / Maven =====
+**/target/
+.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+
+# ===== Node / Frontend =====
+node_modules/
+dist/
+.next/
+*.log
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.factorypath
+.project
+.settings/
+
+# ===== Environment =====
+.env
+.env.local
+.env.*.local
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+app.log
+dev.log
+*.log
+
+# ===== Docker =====
+docker/mysql/data/
+
+# ===== Temp files =====
+*.tmp
+*.bak
+products.json
+products_raw.txt
